@@ -25,6 +25,11 @@ and were good enough to make again.
   Oaxaca on top. Never made; the consommé went off first. Freeze consommé in portions next time.
 - **Tomato bisque butter chicken.** Costco tomato soup as the sauce base, protein milk in
   place of cream.
+- **Turkey wontons, chopstick method.** Made once and they were incredible; couldn't tell it was
+  turkey. Exact recipe is lost. Remembered: ground turkey, tamari, sesame oil, salt, maybe an
+  egg, stirred with a single chopstick until almost saucy. Boiled until they floated, in soup on
+  day one, pan-fried with soy dipping sauce on day two. Start from the Pan-Fried Turkey Dumplings
+  page, which says not to overwork the filling, and compare. Try beating in a splash of stock.
 - Smaller ones: arayes with homemade pita, keema samosas, vindaloo with chuck.
 
 ## Needs a rework before it earns a page
@@ -32,6 +37,10 @@ and were good enough to make again.
 - **Butter chicken pasta** (Oct 2026). Frozen tenders, MDH butter chicken masala, Barami
   protein pasta, evaporated milk. Fine, but less enjoyable than plain pasta or butter chicken
   with naan.
+
+- **Ground beef breakfast sausage** (Dec 2026). The sausage seasoning with 93/7 beef because
+  there was no pork. Fine, but didn't taste like sausage. The turkey version does. If trying beef
+  again, borrow the milk-soaked panko from the Hamburg steak.
 
 ## Made, not adding
 

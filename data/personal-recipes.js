@@ -1677,5 +1677,61 @@ window.PERSONAL_RECIPES = [
     "kcal_total": 1370,
     "protein_total": 120,
     "servings": 2
+  },
+  {
+    "title": "Japanese Hamburg Steak",
+    "slug": "japanese-hamburg-steak",
+    "tags": [
+      "Japanese",
+      "Beef",
+      "High Protein",
+      "Dinner",
+      "Comfort Food"
+    ],
+    "summary": "Soft, juicy beef patties with milk-soaked panko and browned onion, steamed through in the pan and covered in a glossy ketchup, Worcestershire and tamari sauce made from what's left behind.",
+    "ingredients": [
+      "--- PATTIES ---",
+      "1/2 lb 93/7 ground beef",
+      "1/4 medium onion, diced to about the size of rice (1/3 cup)",
+      "1 tbsp unsalted butter, for the onion",
+      "3 tbsp panko, plus 1 tbsp dry to firm up the mix",
+      "2 tbsp milk",
+      "1 egg",
+      "1/2 tsp salt",
+      "1/4 tsp black pepper",
+      "Pinch of nutmeg, optional",
+      "1 to 2 tsp oil, for the pan",
+      "--- PAN SAUCE ---",
+      "1/4 cup beef stock",
+      "2 tbsp ketchup (sugar-free works)",
+      "1 tbsp Worcestershire sauce",
+      "1 tsp tamari",
+      "A little extra diced onion, optional",
+      "1/2 tsp sugar, to taste",
+      "1 tbsp unsalted butter",
+      "--- TO FINISH ---",
+      "Sesame seeds",
+      "Scallions"
+    ],
+    "steps": [
+      "Stir 3 tbsp panko into the milk and let it soak until it turns into a paste.",
+      "Cook the onion in 1 tbsp butter over medium heat until soft and lightly browned, 5 to 7 minutes. Spread it on a plate and cool to room temperature.",
+      "Put the beef, soaked panko, egg, salt, pepper and nutmeg in a bowl. Add the cooled onion and knead for a minute or two, until it's sticky and paler and holds together as a loose ball. Work in the extra tablespoon of dry panko if it's too wet. Ten minutes in the fridge helps if it's still floppy.",
+      "Shape into two ovals, toss each between your palms to knock the air out, and press a dimple in the middle.",
+      "Heat the oil in a stainless steel pan over medium. Sear the first side until browned, up to about 3 minutes. Watch it, because the onion and panko brown faster than plain beef.",
+      "Flip, add a splash of water, cover, and turn the heat to low. Steam 5 to 7 minutes, until the middle reads 160°F. Take the patties out and leave the juices.",
+      "Pour in the stock and let it bubble down by about half. Stir in the ketchup, Worcestershire, tamari and extra onion, and simmer a minute or two until it coats a spoon. Taste, and add the sugar if the ketchup is sharp.",
+      "Turn off the heat and swirl in the last tablespoon of butter until glossy. Spoon over the patties and top with sesame seeds and scallions."
+    ],
+    "notes": "The soaked panko and the kneading are what keep 93% lean beef juicy. The first batch charred a little on medium-high, so this says medium. Macros are estimates that count all of the sauce and both tablespoons of butter, which are about 200 of the calories, so leaving sauce in the pan brings it down. To try next time: brown a spoonful of tomato paste before the stock goes in and reduce it longer, for something closer to a restaurant demi-glace.",
+    "related": [
+      "beef-and-broccoli-stir-fry",
+      "everyday-mustard-smash-burger",
+      "sushi-bake-tuna-handrolls"
+    ],
+    "kcal_total": 850,
+    "protein_total": 58,
+    "servings": 2,
+    "image": "assets/img/japanese-hamburg-steak.jpg"
   }
 ];
