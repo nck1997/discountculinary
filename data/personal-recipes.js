@@ -1695,7 +1695,7 @@ window.PERSONAL_RECIPES = [
       "1/4 medium onion, diced to about the size of rice (1/3 cup)",
       "1 tbsp unsalted butter, for the onion",
       "3 tbsp panko, plus 1 tbsp dry to firm up the mix",
-      "2 tbsp milk",
+      "2 tbsp 2% milk",
       "1 egg",
       "1/2 tsp salt",
       "1/4 tsp black pepper",
@@ -1723,7 +1723,7 @@ window.PERSONAL_RECIPES = [
       "Pour in the stock and let it bubble down by about half. Stir in the ketchup, Worcestershire, tamari and extra onion, and simmer a minute or two until it coats a spoon. Taste, and add the sugar if the ketchup is sharp.",
       "Turn off the heat and swirl in the last tablespoon of butter until glossy. Spoon over the patties and top with sesame seeds and scallions."
     ],
-    "notes": "The soaked panko and the kneading are what keep 93% lean beef juicy. The first batch charred a little on medium-high, so this says medium. Macros are estimates that count all of the sauce and both tablespoons of butter, which are about 200 of the calories, so leaving sauce in the pan brings it down. To try next time: brown a spoonful of tomato paste before the stock goes in and reduce it longer, for something closer to a restaurant demi-glace.",
+    "notes": "The soaked panko and the kneading are what keep 93% lean beef juicy. The first batch charred a little on medium-high, so this says medium. Macros are estimates that count all of the sauce and both tablespoons of butter, which are about 200 of the calories, so leaving sauce in the pan brings it down. Lighter version to try: split one tablespoon of butter, half for the onion and half to finish the sauce, which saves about 50 calories a patty. Also to try: brown a spoonful of tomato paste before the stock goes in and reduce it longer, for something closer to a restaurant demi-glace.",
     "related": [
       "beef-and-broccoli-stir-fry",
       "everyday-mustard-smash-burger",
